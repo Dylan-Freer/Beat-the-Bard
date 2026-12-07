@@ -5,6 +5,10 @@
 			"guid": "00000000000000000000000000000000",
 			"description": "Default Uncontrolled Changelist",
 			"files": [
+				"C:/Users/jshee/Documents/GitHub/Beat-the-Bard/CTAV_Group_Project/Content/Environment/TowerSprite.uasset",
+				"C:/Users/jshee/Documents/GitHub/Beat-the-Bard/CTAV_Group_Project/Content/Environment/TowerTexture.uasset",
+				"C:/Users/jshee/Documents/GitHub/Beat-the-Bard/CTAV_Group_Project/Content/Maps/2DdungeonMap.umap",
+				"C:/Users/jshee/Documents/GitHub/Beat-the-Bard/CTAV_Group_Project/Content/Blueprints/Characters/skeletonBPSprite.uasset",
 				"C:/Users/dfreer300/Documents/GitHub/Beat-the-Bard/CTAV_Group_Project/Content/WBP_ServerPanel.uasset",
 				"C:/Users/dfreer300/Documents/GitHub/Beat-the-Bard/CTAV_Group_Project/Content/Maps/Lvl_StartScreen.umap",
 				"C:/Users/dfreer300/Documents/GitHub/Beat-the-Bard/CTAV_Group_Project/Content/WDP_StartMenu.uasset",
