@@ -5,6 +5,12 @@
 			"guid": "00000000000000000000000000000000",
 			"description": "Default Uncontrolled Changelist",
 			"files": [
+				"C:/Users/EHARRI301/Documents/GitHub/Beat-the-Bard/CTAV_Group_Project/Content/Environment/GrassLand/Terrain/Grassland_Terrain_ExtraTiles_TileSet.uasset",
+				"C:/Users/EHARRI301/Documents/GitHub/Beat-the-Bard/CTAV_Group_Project/Content/Maps/2DdungeonMap.umap",
+				"C:/Users/EHARRI301/Documents/GitHub/Beat-the-Bard/CTAV_Group_Project/Content/Environment/GrassLand/Props/basic-grass.uasset",
+				"C:/Users/EHARRI301/Documents/GitHub/Beat-the-Bard/CTAV_Group_Project/Content/Environment/GrassLand/Props/GrassLand_TallGrass_1_Sprite.uasset",
+				"C:/Users/EHARRI301/Documents/GitHub/Beat-the-Bard/CTAV_Group_Project/Content/Environment/GrassLand/Props/GrassLand_Stone_2_Sprite.uasset",
+				"C:/Users/EHARRI301/Documents/GitHub/Beat-the-Bard/CTAV_Group_Project/Content/Environment/GrassLand/Props/GrassLand_TallGrass_2_Sprite.uasset",
 				"C:/Users/jshee/Documents/GitHub/Beat-the-Bard/CTAV_Group_Project/Content/Environment/TowerSprite.uasset",
 				"C:/Users/jshee/Documents/GitHub/Beat-the-Bard/CTAV_Group_Project/Content/Environment/TowerTexture.uasset",
 				"C:/Users/jshee/Documents/GitHub/Beat-the-Bard/CTAV_Group_Project/Content/Maps/2DdungeonMap.umap",
