@@ -9,8 +9,19 @@
             "modernui": 1
         },
         "classnamespace": "box",
-        "rect": [ 34.0, 77.0, 1852.0, 921.0 ],
+        "rect": [ -284.0, 141.0, 1852.0, 921.0 ],
         "boxes": [
+            {
+                "box": {
+                    "id": "obj-66",
+                    "linecount": 6,
+                    "maxclass": "comment",
+                    "numinlets": 1,
+                    "numoutlets": 0,
+                    "patching_rect": [ 945.0, 89.5, 280.0, 89.0 ],
+                    "text": "https://github.com/tkzic/max-projects/tree/master/synth-design-2\n\nFound this on a github repository and used to be able to hear what the bard plays \n "
+                }
+            },
             {
                 "box": {
                     "fontname": "Arial",
@@ -21,7 +32,6 @@
                     "numinlets": 1,
                     "numoutlets": 0,
                     "patching_rect": [ 1448.0, 654.0, 100.0, 48.0 ],
-                    "presentation_linecount": 3,
                     "text": "Use mouse to select area of buffer to play"
                 }
             },
@@ -1115,7 +1125,7 @@
                     "numoutlets": 2,
                     "outlettype": [ "", "bang" ],
                     "parameter_enable": 0,
-                    "patching_rect": [ 1375.0, 311.0, 50.0, 22.0 ]
+                    "patching_rect": [ 1379.0, 310.0, 50.0, 22.0 ]
                 }
             },
             {
@@ -8664,34 +8674,12 @@
             },
             {
                 "box": {
-                    "id": "obj-17",
-                    "maxclass": "number",
-                    "numinlets": 1,
-                    "numoutlets": 2,
-                    "outlettype": [ "", "bang" ],
-                    "parameter_enable": 0,
-                    "patching_rect": [ 406.0, 1020.0, 50.0, 22.0 ]
-                }
-            },
-            {
-                "box": {
-                    "id": "obj-16",
-                    "maxclass": "newobj",
-                    "numinlets": 1,
-                    "numoutlets": 1,
-                    "outlettype": [ "" ],
-                    "patching_rect": [ 406.0, 962.0, 97.0, 22.0 ],
-                    "text": "udpreceive 7374"
-                }
-            },
-            {
-                "box": {
                     "id": "obj-11",
                     "maxclass": "newobj",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 113.63636255264282, 1011.3636267185211, 178.0, 22.0 ],
-                    "text": "udpsend 255.255.255.255 7374"
+                    "patching_rect": [ 117.0, 1088.0, 138.0, 22.0 ],
+                    "text": "udpsend 127.0.0.1 5005"
                 }
             }
         ],
@@ -8837,12 +8825,6 @@
                 "patchline": {
                     "destination": [ "obj-54", 0 ],
                     "source": [ "obj-15", 0 ]
-                }
-            },
-            {
-                "patchline": {
-                    "destination": [ "obj-17", 0 ],
-                    "source": [ "obj-16", 0 ]
                 }
             },
             {

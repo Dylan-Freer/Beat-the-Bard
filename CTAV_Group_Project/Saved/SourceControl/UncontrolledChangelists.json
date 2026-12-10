@@ -5,6 +5,8 @@
 			"guid": "00000000000000000000000000000000",
 			"description": "Default Uncontrolled Changelist",
 			"files": [
+				"C:/Users/kkane301/Documents/GitHub/Beat-the-Bard/CTAV_Group_Project/Content/Blueprints/OSCServer.uasset",
+				"C:/Users/kkane301/Documents/GitHub/Beat-the-Bard/CTAV_Group_Project/Content/Maps/Lvl_StartScreen.umap",
 				"C:/Users/jsheer300/Documents/GitHub/Beat-the-Bard/CTAV_Group_Project/Content/Blueprints/Characters/skeletonBPSprite.uasset",
 				"C:/Users/jsheer300/Documents/GitHub/Beat-the-Bard/CTAV_Group_Project/Content/PlayerCharacters/Skeleton/skeletonAttack/Attack.uasset",
 				"C:/Users/jsheer300/Documents/GitHub/Beat-the-Bard/CTAV_Group_Project/Content/PlayerCharacters/Skeleton/skeletonAttack/Attack_Sprite_0.uasset",
