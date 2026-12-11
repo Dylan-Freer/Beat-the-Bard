@@ -13,6 +13,16 @@
         "boxes": [
             {
                 "box": {
+                    "id": "obj-17",
+                    "maxclass": "newobj",
+                    "numinlets": 1,
+                    "numoutlets": 0,
+                    "patching_rect": [ 287.0, 1052.0, 151.0, 22.0 ],
+                    "text": "udpsend 10.14.2.235 5005"
+                }
+            },
+            {
+                "box": {
                     "id": "obj-16",
                     "maxclass": "newobj",
                     "numinlets": 1,
@@ -8690,7 +8700,7 @@
                     "numinlets": 1,
                     "numoutlets": 0,
                     "patching_rect": [ 117.0, 1052.0, 151.0, 22.0 ],
-                    "text": "udpsend 10.14.2.237 5005"
+                    "text": "udpsend 10.14.2.233 5005"
                 }
             }
         ],
@@ -8841,6 +8851,14 @@
             {
                 "patchline": {
                     "destination": [ "obj-11", 0 ],
+                    "order": 1,
+                    "source": [ "obj-16", 0 ]
+                }
+            },
+            {
+                "patchline": {
+                    "destination": [ "obj-17", 0 ],
+                    "order": 0,
                     "source": [ "obj-16", 0 ]
                 }
             },
