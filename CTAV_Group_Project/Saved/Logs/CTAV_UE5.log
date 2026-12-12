@@ -4266,3 +4266,33 @@ Purging the undo buffer...
 [2026.12.12-14.08.12:736][ 81]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/Audio/PCdeath_Auto4
 [2026.12.12-14.08.12:736][ 81]LogSavePackage: Moving '../../../../../../Users/jshee/Documents/GitHub/Beat-the-Bard/CTAV_Group_Project/Saved/PCdeath_Auto4C8A8A7EA48225F74A3652CA20DF76E96.tmp' to '../../../../../../Users/jshee/Documents/GitHub/Beat-the-Bard/CTAV_Group_Project/Saved/Autosaves/Game/Audio/PCdeath_Auto4.uasset'
 [2026.12.12-14.08.12:738][ 81]LogFileHelpers: Auto-saving content packages took 0.034
+[2026.12.12-14.08.57:256][356]LogUObjectHash: Compacting FUObjectHashTables data took   0.50ms
+[2026.12.12-14.08.57:261][356]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.12-14.08.57:312][356]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Audio/bardDeath] ([1] browsable assets)...
+[2026.12.12-14.08.57:312][356]OBJ SavePackage: Finished generating thumbnails for package [/Game/Audio/bardDeath]
+[2026.12.12-14.08.57:312][356]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/Audio/bardDeath" FILE="../../../../../../Users/jshee/Documents/GitHub/Beat-the-Bard/CTAV_Group_Project/Content/Audio/bardDeath.uasset" SILENT=true
+[2026.12.12-14.08.57:320][356]LogSavePackage: Moving output files for package: /Game/Audio/bardDeath
+[2026.12.12-14.08.57:320][356]LogSavePackage: Moving '../../../../../../Users/jshee/Documents/GitHub/Beat-the-Bard/CTAV_Group_Project/Saved/bardDeathC01D4D9D43A8FF201135DE9904EF64B1.tmp' to '../../../../../../Users/jshee/Documents/GitHub/Beat-the-Bard/CTAV_Group_Project/Content/Audio/bardDeath.uasset'
+[2026.12.12-14.08.57:322][356]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Audio/NPCdeath] ([1] browsable assets)...
+[2026.12.12-14.08.57:322][356]OBJ SavePackage: Finished generating thumbnails for package [/Game/Audio/NPCdeath]
+[2026.12.12-14.08.57:322][356]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/Audio/NPCdeath" FILE="../../../../../../Users/jshee/Documents/GitHub/Beat-the-Bard/CTAV_Group_Project/Content/Audio/NPCdeath.uasset" SILENT=true
+[2026.12.12-14.08.57:327][356]LogSavePackage: Moving output files for package: /Game/Audio/NPCdeath
+[2026.12.12-14.08.57:327][356]LogSavePackage: Moving '../../../../../../Users/jshee/Documents/GitHub/Beat-the-Bard/CTAV_Group_Project/Saved/NPCdeath562EDAC2424FAFD182C07AB2DB359E68.tmp' to '../../../../../../Users/jshee/Documents/GitHub/Beat-the-Bard/CTAV_Group_Project/Content/Audio/NPCdeath.uasset'
+[2026.12.12-14.08.57:329][356]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Audio/PCdeath] ([1] browsable assets)...
+[2026.12.12-14.08.57:329][356]OBJ SavePackage: Finished generating thumbnails for package [/Game/Audio/PCdeath]
+[2026.12.12-14.08.57:329][356]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/Audio/PCdeath" FILE="../../../../../../Users/jshee/Documents/GitHub/Beat-the-Bard/CTAV_Group_Project/Content/Audio/PCdeath.uasset" SILENT=true
+[2026.12.12-14.08.57:335][356]LogSavePackage: Moving output files for package: /Game/Audio/PCdeath
+[2026.12.12-14.08.57:336][356]LogSavePackage: Moving '../../../../../../Users/jshee/Documents/GitHub/Beat-the-Bard/CTAV_Group_Project/Saved/PCdeath433C4DE743AF52B90DFAA3AB7BF76A92.tmp' to '../../../../../../Users/jshee/Documents/GitHub/Beat-the-Bard/CTAV_Group_Project/Content/Audio/PCdeath.uasset'
+[2026.12.12-14.08.57:359][356]LogFileHelpers: InternalPromptForCheckoutAndSave took 98.279 ms (total: 3.43 sec)
+[2026.12.12-14.08.57:403][356]LogContentValidation: Display: Starting to validate 3 assets
+[2026.12.12-14.08.57:403][356]LogContentValidation: Enabled validators:
+[2026.12.12-14.08.57:403][356]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.12-14.08.57:403][356]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.12-14.08.57:403][356]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.12-14.08.57:403][356]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.12-14.08.57:403][356]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.12-14.08.57:403][356]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.12-14.08.57:403][356]AssetCheck: /Game/Audio/bardDeath Validating asset
+[2026.12.12-14.08.57:403][356]AssetCheck: /Game/Audio/NPCdeath Validating asset
+[2026.12.12-14.08.57:403][356]AssetCheck: /Game/Audio/PCdeath Validating asset
+[2026.12.12-14.08.57:425][356]LogSourceControl: Display: Uncontrolled Changelist persistency file saved ../../../../../../Users/jshee/Documents/GitHub/Beat-the-Bard/CTAV_Group_Project/Saved/SourceControl/UncontrolledChangelists.json
