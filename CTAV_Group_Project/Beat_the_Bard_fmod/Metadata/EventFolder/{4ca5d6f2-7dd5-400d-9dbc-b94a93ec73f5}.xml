@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="EventFolder" id="{4ca5d6f2-7dd5-400d-9dbc-b94a93ec73f5}">
+		<property name="color">
+			<value>Purple</value>
+		</property>
+		<property name="name">
+			<value>Attacks</value>
+		</property>
+		<relationship name="folder">
+			<destination>{c5fb9b69-3852-4002-99a2-3a0f87ad416b}</destination>
+		</relationship>
+	</object>
+</objects>

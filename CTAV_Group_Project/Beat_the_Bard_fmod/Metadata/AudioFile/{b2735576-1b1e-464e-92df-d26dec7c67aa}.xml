@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{b2735576-1b1e-464e-92df-d26dec7c67aa}">
+		<property name="assetPath">
+			<value>Music/Stage1_Plains_Base.wav</value>
+		</property>
+		<property name="isStreaming">
+			<value>true</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>44.0999985</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>115.7795918367347</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{a7d6bf28-cfc6-4ed5-82d9-ca5488a31809}</destination>
+		</relationship>
+	</object>
+</objects>

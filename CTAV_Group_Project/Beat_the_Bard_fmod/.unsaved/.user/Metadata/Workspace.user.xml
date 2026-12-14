@@ -4,10 +4,20 @@
 		<relationship name="projectSettings">
 			<destination>{a1dd0e72-6de3-4d08-bc29-15bd28e70a66}</destination>
 		</relationship>
+		<relationship name="changelist">
+			<destination>{ccd451c8-e521-4590-82fa-7d6b7d821dc3}</destination>
+		</relationship>
 	</object>
 	<object class="ProjectSettings" id="{a1dd0e72-6de3-4d08-bc29-15bd28e70a66}">
+		<property name="openWindows">
+			<value>Event Editor 1</value>
+		</property>
+		<property name="windowLayout">
+			<value>AAAAAgAAABYAQQB1AGQAaQBvACAAQgBpAG4AIAAxAAAAQgHZ0MsAAwAAAAACBAAAASoAAAOTAAAEBgAAAgQAAAFJAAADkwAABAYAAAAAAAAAAAeAAAACBAAAAUkAAAOTAAAEBgAAABwARQB2AGUAbgB0ACAARQBkAGkAdABvAHIAIAAxAAAAQgHZ0MsAAwAAAAAAAP////gAAAd/AAAEBwAAAoAAAAEUAAAGnwAAArcAAAAAAgAAAAeAAAAAAAAAABcAAAd/AAAEBw==</value>
+		</property>
 		<relationship name="activePlatform">
 			<destination>{d0842cc8-482e-4bd6-b035-976b24e5a8c4}</destination>
 		</relationship>
 	</object>
+	<object class="WorkspaceChangelist" id="{ccd451c8-e521-4590-82fa-7d6b7d821dc3}" />
 </objects>

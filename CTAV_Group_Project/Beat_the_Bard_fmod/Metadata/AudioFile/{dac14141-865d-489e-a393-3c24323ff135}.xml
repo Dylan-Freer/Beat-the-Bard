@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{dac14141-865d-489e-a393-3c24323ff135}">
+		<property name="assetPath">
+			<value>Music/Stage3_Castlewalk_Base.wav</value>
+		</property>
+		<property name="isStreaming">
+			<value>true</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>44.0999985</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>29.694399092970521</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{a7d6bf28-cfc6-4ed5-82d9-ca5488a31809}</destination>
+		</relationship>
+	</object>
+</objects>

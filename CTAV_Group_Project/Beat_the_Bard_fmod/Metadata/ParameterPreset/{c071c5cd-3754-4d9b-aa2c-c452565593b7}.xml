@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="ParameterPreset" id="{c071c5cd-3754-4d9b-aa2c-c452565593b7}">
+		<property name="name">
+			<value>Attacks</value>
+		</property>
+		<relationship name="folder">
+			<destination>{a2b1f409-d8d3-439c-85df-e5e8dca17f41}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{0af423e1-056c-4b54-b4bb-145f7712f6dc}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{0af423e1-056c-4b54-b4bb-145f7712f6dc}">
+		<property name="parameterType">
+			<value>1</value>
+		</property>
+		<property name="maximum">
+			<value>5</value>
+		</property>
+		<property name="isGlobal">
+			<value>true</value>
+		</property>
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+		<property name="isExposedRecursively">
+			<value>false</value>
+		</property>
+	</object>
+</objects>
