@@ -14475,6 +14475,7 @@ Script Stack (0 frames) :
 [2026.12.15-18.25.57:033][918]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
 [2026.12.15-18.25.57:033][918]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
 [2026.12.15-18.25.57:033][918]AssetCheck: /Game/Blueprints/Attacks_NPCs/LightningAttack/lightningStrikBP Validating asset
+<<<<<<< Updated upstream
 [2026.12.15-18.27.19:756][686]LogUObjectHash: Compacting FUObjectHashTables data took   1.64ms
 [2026.12.15-18.27.21:945][887]LogUObjectHash: Compacting FUObjectHashTables data took   1.55ms
 [2026.12.15-18.27.22:059][887]LogStall: Shutdown...
@@ -14583,3 +14584,5 @@ Script Stack (0 frames) :
 [2026.12.15-18.27.27:495][888]LogD3D12RHI: ~FD3D12DynamicRHI
 [2026.12.15-18.27.27:525][888]LogExit: Exiting.
 [2026.12.15-18.27.27:561][888]Log file closed, 12/15/26 18:27:27
+=======
+>>>>>>> Stashed changes
