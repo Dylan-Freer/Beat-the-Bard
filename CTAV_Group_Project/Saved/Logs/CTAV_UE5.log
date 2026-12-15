@@ -10418,3 +10418,6 @@ LogConfig: Set CVar [[r.VRS.ContrastAdaptiveShading:1]]
 [2026.12.15-17.11.03:258][ 45]AssetCheck: /Game/Maps/2DdungeonMap Validating asset
 [2026.12.15-17.11.03:258][ 45]AssetCheck: /Game/Blueprints/OSCServer Validating asset
 [2026.12.15-17.11.03:258][ 45]AssetCheck: /Game/Blueprints/Minion/enemySpawnerBP Validating asset
+[2026.12.15-17.11.37:973][317]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 16783.654297
+[2026.12.15-17.11.38:973][320]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.15-17.11.38:973][320]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 16784.322266, Update Interval: 312.389282
