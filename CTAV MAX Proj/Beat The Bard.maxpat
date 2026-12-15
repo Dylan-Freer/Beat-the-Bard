@@ -9,8 +9,18 @@
             "modernui": 1
         },
         "classnamespace": "box",
-        "rect": [ 34.0, 77.0, 1852.0, 921.0 ],
+        "rect": [ 34.0, 77.0, 1452.0, 921.0 ],
         "boxes": [
+            {
+                "box": {
+                    "id": "obj-69",
+                    "maxclass": "newobj",
+                    "numinlets": 1,
+                    "numoutlets": 0,
+                    "patching_rect": [ 457.75, 1052.0, 151.0, 22.0 ],
+                    "text": "udpsend 10.14.2.161 5005"
+                }
+            },
             {
                 "box": {
                     "id": "obj-17",
@@ -2723,9 +2733,8 @@
                             "modernui": 1
                         },
                         "classnamespace": "box",
-                        "rect": [ 134.0, 134.0, 939.0, 401.0 ],
+                        "rect": [ 34.0, 77.0, 1852.0, 921.0 ],
                         "default_fontsize": 10.0,
-                        "visible": 1,
                         "boxes": [
                             {
                                 "box": {
@@ -2758,7 +2767,6 @@
                                         },
                                         "classnamespace": "box",
                                         "rect": [ 134.0, 134.0, 479.0, 329.0 ],
-                                        "visible": 1,
                                         "boxes": [
                                             {
                                                 "box": {
@@ -6978,7 +6986,6 @@
                                         "classnamespace": "box",
                                         "rect": [ 134.0, 134.0, 640.0, 480.0 ],
                                         "default_fontsize": 10.0,
-                                        "visible": 1,
                                         "boxes": [
                                             {
                                                 "box": {
@@ -8504,7 +8511,6 @@
                         "classnamespace": "box",
                         "rect": [ 134.0, 134.0, 210.0, 240.0 ],
                         "default_fontsize": 10.0,
-                        "visible": 1,
                         "boxes": [
                             {
                                 "box": {
@@ -8851,13 +8857,20 @@
             {
                 "patchline": {
                     "destination": [ "obj-11", 0 ],
-                    "order": 1,
+                    "order": 2,
                     "source": [ "obj-16", 0 ]
                 }
             },
             {
                 "patchline": {
                     "destination": [ "obj-17", 0 ],
+                    "order": 1,
+                    "source": [ "obj-16", 0 ]
+                }
+            },
+            {
+                "patchline": {
+                    "destination": [ "obj-69", 0 ],
                     "order": 0,
                     "source": [ "obj-16", 0 ]
                 }
