@@ -112,7 +112,6 @@
 			<destination>{5e038c1d-ceb2-4e92-bef4-2d8e714142b1}</destination>
 			<destination>{f5cbc039-88a0-4e80-a256-82ae56c89926}</destination>
 			<destination>{e80db5a9-676e-4610-9a8d-62b0a3ec8bb1}</destination>
-			<destination>{89d2e205-2781-44b1-b987-b26195166599}</destination>
 			<destination>{be7188f8-9fdb-42bd-8e31-7709e40cee91}</destination>
 			<destination>{ecc84fc4-e215-46bd-8b8e-0f14a8dd576d}</destination>
 			<destination>{7cb99a2f-2fc9-455f-8ccd-9093dbcac23b}</destination>
@@ -446,20 +445,6 @@
 	<object class="TransitionMarker" id="{e80db5a9-676e-4610-9a8d-62b0a3ec8bb1}">
 		<property name="position">
 			<value>467.6708390022676</value>
-		</property>
-		<relationship name="timeline">
-			<destination>{3bfe0134-0ca5-4799-9489-3039fc1b6084}</destination>
-		</relationship>
-		<relationship name="markerTrack">
-			<destination>{613c6c6c-4134-4574-9500-79488ac86420}</destination>
-		</relationship>
-		<relationship name="destination">
-			<destination>{be7188f8-9fdb-42bd-8e31-7709e40cee91}</destination>
-		</relationship>
-	</object>
-	<object class="TransitionMarker" id="{89d2e205-2781-44b1-b987-b26195166599}">
-		<property name="position">
-			<value>526.41668934240363</value>
 		</property>
 		<relationship name="timeline">
 			<destination>{3bfe0134-0ca5-4799-9489-3039fc1b6084}</destination>
