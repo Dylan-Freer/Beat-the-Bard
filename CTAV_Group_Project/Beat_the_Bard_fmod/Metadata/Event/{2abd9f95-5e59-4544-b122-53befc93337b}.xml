@@ -172,7 +172,7 @@
 			<value>29.694399092970514</value>
 		</property>
 		<property name="volume">
-			<value>-9</value>
+			<value>-12</value>
 		</property>
 		<relationship name="audioFile">
 			<destination>{dac14141-865d-489e-a393-3c24323ff135}</destination>
@@ -185,6 +185,9 @@
 		<property name="length">
 			<value>93.100000000000023</value>
 		</property>
+		<property name="volume">
+			<value>-6</value>
+		</property>
 		<relationship name="audioFile">
 			<destination>{55d4d219-cec4-4fe7-9f26-3474b0e43895}</destination>
 		</relationship>
@@ -196,6 +199,9 @@
 		<property name="length">
 			<value>92.670839002267599</value>
 		</property>
+		<property name="volume">
+			<value>-8</value>
+		</property>
 		<relationship name="audioFile">
 			<destination>{767dbb03-7c60-402e-aedb-5cd0770440e3}</destination>
 		</relationship>
@@ -206,6 +212,9 @@
 		</property>
 		<property name="length">
 			<value>46.416689342403629</value>
+		</property>
+		<property name="volume">
+			<value>-7</value>
 		</property>
 		<relationship name="audioFile">
 			<destination>{445ba24e-4d77-47c7-802e-e3a3125ae9ba}</destination>
