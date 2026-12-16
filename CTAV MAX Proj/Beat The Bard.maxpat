@@ -9,8 +9,23 @@
             "modernui": 1
         },
         "classnamespace": "box",
-        "rect": [ 34.0, 77.0, 1452.0, 921.0 ],
+        "rect": [ 34.0, 77.0, 1852.0, 921.0 ],
+        "openinpresentation": 1,
         "boxes": [
+            {
+                "box": {
+                    "id": "obj-91",
+                    "linecount": 3,
+                    "maxclass": "comment",
+                    "numinlets": 1,
+                    "numoutlets": 0,
+                    "patching_rect": [ 494.0, 427.0, 150.0, 48.0 ],
+                    "presentation": 1,
+                    "presentation_linecount": 3,
+                    "presentation_rect": [ 569.0, 420.0, 150.0, 48.0 ],
+                    "text": "if you can't hear - go into audio status and ensure the sample rate is 48k"
+                }
+            },
             {
                 "box": {
                     "id": "obj-69",
@@ -330,15 +345,15 @@
                     "preset_data": [
                         {
                             "number": 1,
-                            "data": [ 5, "obj-1", "kslider", "int", 50, 5, "obj-4", "number", "int", 50, 5, "obj-246", "number", "int", 0, 5, "obj-244", "live.gain~", "float", 0.0, 5, "obj-243", "number", "float", 146.832382, 5, "obj-240", "live.dial", "float", 10.0, 5, "obj-239", "live.dial", "float", 20.0, 5, "obj-238", "live.dial", "float", 1.0, 5, "obj-237", "live.dial", "float", 1133.858276, 5, "obj-230", "live.numbox", "float", 0.0, 5, "obj-228", "live.numbox", "float", 0.0, 5, "obj-226", "number", "float", 1000.0, 5, "obj-225", "number", "float", 0.5, 5, "obj-223", "number", "int", 0, 5, "obj-222", "number~", "list", 0.0, 5, "obj-220", "number", "int", 1, 5, "obj-50", "live.menu", "float", 1.0, 5, "obj-71", "number", "int", 0 ]
+                            "data": [ 5, "obj-1", "kslider", "int", 50, 5, "obj-4", "number", "int", 50, 5, "obj-246", "number", "int", 0, 5, "obj-243", "number", "float", 146.832382, 5, "obj-230", "live.numbox", "float", 0.0, 5, "obj-228", "live.numbox", "float", 0.0, 5, "obj-226", "number", "float", 1000.0, 5, "obj-225", "number", "float", 0.5, 5, "obj-223", "number", "int", 0, 5, "obj-222", "number~", "list", 0.0, 5, "obj-220", "number", "int", 1, 5, "obj-71", "number", "int", 0 ]
                         },
                         {
                             "number": 2,
-                            "data": [ 5, "obj-1", "kslider", "int", 67, 5, "obj-4", "number", "int", 67, 5, "obj-246", "number", "int", 0, 5, "obj-244", "live.gain~", "float", 0.0, 5, "obj-243", "number", "float", 391.995422, 5, "obj-240", "live.dial", "float", 10.0, 5, "obj-239", "live.dial", "float", 20.0, 5, "obj-238", "live.dial", "float", 1.0, 5, "obj-237", "live.dial", "float", 1133.858276, 5, "obj-230", "live.numbox", "float", 27.0, 5, "obj-228", "live.numbox", "float", 30.0, 5, "obj-226", "number", "float", 1000.0, 5, "obj-225", "number", "float", 0.5, 5, "obj-223", "number", "int", 0, 5, "obj-222", "number~", "list", 0.0, 5, "obj-220", "number", "int", 2, 5, "obj-50", "live.menu", "float", 2.0, 5, "obj-71", "number", "int", 0 ]
+                            "data": [ 5, "obj-1", "kslider", "int", 67, 5, "obj-4", "number", "int", 67, 5, "obj-246", "number", "int", 0, 5, "obj-243", "number", "float", 391.995422, 5, "obj-230", "live.numbox", "float", 27.0, 5, "obj-228", "live.numbox", "float", 30.0, 5, "obj-226", "number", "float", 1000.0, 5, "obj-225", "number", "float", 0.5, 5, "obj-223", "number", "int", 0, 5, "obj-222", "number~", "list", 0.0, 5, "obj-220", "number", "int", 2, 5, "obj-71", "number", "int", 0 ]
                         },
                         {
                             "number": 3,
-                            "data": [ 5, "obj-1", "kslider", "int", 57, 5, "obj-4", "number", "int", 57, 5, "obj-246", "number", "int", 0, 5, "obj-244", "live.gain~", "float", 0.0, 5, "obj-243", "number", "float", 220.0, 5, "obj-240", "live.dial", "float", 18.0, 5, "obj-239", "live.dial", "float", 39.0, 5, "obj-238", "live.dial", "float", 1.0, 5, "obj-237", "live.dial", "float", 1770.078735, 5, "obj-230", "live.numbox", "float", 4.0, 5, "obj-228", "live.numbox", "float", 17.0, 5, "obj-226", "number", "float", 1000.0, 5, "obj-225", "number", "float", 0.5, 5, "obj-223", "number", "int", 0, 5, "obj-222", "number~", "list", 0.0, 5, "obj-220", "number", "int", 2, 5, "obj-50", "live.menu", "float", 2.0, 5, "obj-71", "number", "int", 0, 5, "obj-76", "number", "float", 624.988708, 5, "obj-77", "number", "float", 1218.730225, 5, "obj-201", "toggle", "int", 0 ]
+                            "data": [ 5, "obj-1", "kslider", "int", 57, 5, "obj-4", "number", "int", 57, 5, "obj-246", "number", "int", 0, 5, "obj-243", "number", "float", 220.0, 5, "obj-230", "live.numbox", "float", 4.0, 5, "obj-228", "live.numbox", "float", 17.0, 5, "obj-226", "number", "float", 1000.0, 5, "obj-225", "number", "float", 0.5, 5, "obj-223", "number", "int", 0, 5, "obj-222", "number~", "list", 0.0, 5, "obj-220", "number", "int", 2, 5, "obj-71", "number", "int", 0, 5, "obj-76", "number", "float", 624.988708, 5, "obj-77", "number", "float", 1218.730225, 5, "obj-201", "toggle", "int", 0 ]
                         }
                     ]
                 }
@@ -553,15 +568,6 @@
             },
             {
                 "box": {
-                    "id": "obj-72",
-                    "maxclass": "scope~",
-                    "numinlets": 2,
-                    "numoutlets": 0,
-                    "patching_rect": [ 1756.0, 562.0, 151.0, 61.5 ]
-                }
-            },
-            {
-                "box": {
                     "fontname": "Arial",
                     "fontsize": 12.0,
                     "id": "obj-71",
@@ -669,6 +675,8 @@
                     "outlettype": [ "", "", "float" ],
                     "parameter_enable": 1,
                     "patching_rect": [ 950.0, 262.0, 100.0, 15.0 ],
+                    "presentation": 1,
+                    "presentation_rect": [ 753.0, 318.0, 100.0, 15.0 ],
                     "saved_attribute_attributes": {
                         "valueof": {
                             "parameter_enum": [ "off", "sine", "saw", "square", "sample" ],
@@ -960,6 +968,8 @@
                     "outlettype": [ "", "float" ],
                     "parameter_enable": 1,
                     "patching_rect": [ 1364.0, 591.0, 44.0, 48.0 ],
+                    "presentation": 1,
+                    "presentation_rect": [ 994.0, 420.0, 44.0, 48.0 ],
                     "saved_attribute_attributes": {
                         "valueof": {
                             "parameter_initial": [ 400 ],
@@ -984,6 +994,8 @@
                     "outlettype": [ "", "float" ],
                     "parameter_enable": 1,
                     "patching_rect": [ 1320.0, 591.0, 44.0, 48.0 ],
+                    "presentation": 1,
+                    "presentation_rect": [ 950.0, 420.0, 44.0, 48.0 ],
                     "saved_attribute_attributes": {
                         "valueof": {
                             "parameter_initial": [ 1 ],
@@ -1008,6 +1020,8 @@
                     "outlettype": [ "", "float" ],
                     "parameter_enable": 1,
                     "patching_rect": [ 1276.0, 591.0, 44.0, 48.0 ],
+                    "presentation": 1,
+                    "presentation_rect": [ 906.0, 420.0, 44.0, 48.0 ],
                     "saved_attribute_attributes": {
                         "valueof": {
                             "parameter_initial": [ 20 ],
@@ -1031,6 +1045,8 @@
                     "outlettype": [ "", "float" ],
                     "parameter_enable": 1,
                     "patching_rect": [ 1232.0, 591.0, 44.0, 48.0 ],
+                    "presentation": 1,
+                    "presentation_rect": [ 862.0, 420.0, 44.0, 48.0 ],
                     "saved_attribute_attributes": {
                         "valueof": {
                             "parameter_initial": [ 10 ],
@@ -1096,6 +1112,8 @@
                     "outlettype": [ "signal", "signal", "", "float", "list" ],
                     "parameter_enable": 1,
                     "patching_rect": [ 950.0, 666.0, 136.0, 47.0 ],
+                    "presentation": 1,
+                    "presentation_rect": [ 871.0, 307.0, 136.0, 47.0 ],
                     "saved_attribute_attributes": {
                         "valueof": {
                             "parameter_initial": [ 0.0 ],
@@ -1117,7 +1135,9 @@
                     "maxclass": "ezdac~",
                     "numinlets": 2,
                     "numoutlets": 0,
-                    "patching_rect": [ 950.0, 723.0, 45.0, 45.0 ]
+                    "patching_rect": [ 950.0, 723.0, 45.0, 45.0 ],
+                    "presentation": 1,
+                    "presentation_rect": [ 871.0, 364.0, 45.0, 45.0 ]
                 }
             },
             {
@@ -7522,7 +7542,9 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 117.0, 745.0, 259.0, 27.0 ]
+                    "patching_rect": [ 117.0, 745.0, 259.0, 27.0 ],
+                    "presentation": 1,
+                    "presentation_rect": [ 731.0, 373.0, 128.0, 27.0 ]
                 }
             },
             {
@@ -9659,14 +9681,6 @@
             {
                 "patchline": {
                     "destination": [ "obj-212", 0 ],
-                    "order": 1,
-                    "source": [ "obj-63", 0 ]
-                }
-            },
-            {
-                "patchline": {
-                    "destination": [ "obj-72", 0 ],
-                    "order": 0,
                     "source": [ "obj-63", 0 ]
                 }
             },
@@ -9764,6 +9778,11 @@
             },
             "inherited_shortname": 1
         },
-        "autosave": 0
+        "autosave": 0,
+        "boxgroups": [
+            {
+                "boxes": [ "obj-50", "obj-237", "obj-238", "obj-239", "obj-240", "obj-244", "obj-8", "obj-103" ]
+            }
+        ]
     }
 }
