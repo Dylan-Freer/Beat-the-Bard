@@ -171,6 +171,9 @@
 		<property name="length">
 			<value>29.694399092970514</value>
 		</property>
+		<property name="volume">
+			<value>-9</value>
+		</property>
 		<relationship name="audioFile">
 			<destination>{dac14141-865d-489e-a393-3c24323ff135}</destination>
 		</relationship>
