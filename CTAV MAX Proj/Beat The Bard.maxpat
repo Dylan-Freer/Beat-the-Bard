@@ -9,9 +9,23 @@
             "modernui": 1
         },
         "classnamespace": "box",
-        "rect": [ 34.0, 77.0, 1852.0, 921.0 ],
+        "rect": [ 992.0, 51.0, 927.0, 980.0 ],
         "openinpresentation": 1,
         "boxes": [
+            {
+                "box": {
+                    "autofit": 1,
+                    "id": "obj-87",
+                    "maxclass": "fpic",
+                    "numinlets": 1,
+                    "numoutlets": 1,
+                    "outlettype": [ "jit_matrix" ],
+                    "patching_rect": [ 738.5, 580.5, 100.0, 50.0 ],
+                    "pic": "C:/Users/kkane301/Downloads/Optimus_skull-pixelated (1).png",
+                    "presentation": 1,
+                    "presentation_rect": [ 781.5, 259.0, 143.0, 158.0 ]
+                }
+            },
             {
                 "box": {
                     "id": "obj-91",
@@ -22,7 +36,7 @@
                     "patching_rect": [ 494.0, 427.0, 150.0, 48.0 ],
                     "presentation": 1,
                     "presentation_linecount": 3,
-                    "presentation_rect": [ 569.0, 420.0, 150.0, 48.0 ],
+                    "presentation_rect": [ 1155.0, 354.0, 150.0, 48.0 ],
                     "text": "if you can't hear - go into audio status and ensure the sample rate is 48k"
                 }
             },
@@ -676,7 +690,7 @@
                     "parameter_enable": 1,
                     "patching_rect": [ 950.0, 262.0, 100.0, 15.0 ],
                     "presentation": 1,
-                    "presentation_rect": [ 753.0, 318.0, 100.0, 15.0 ],
+                    "presentation_rect": [ 1217.5, 13.0, 100.0, 15.0 ],
                     "saved_attribute_attributes": {
                         "valueof": {
                             "parameter_enum": [ "off", "sine", "saw", "square", "sample" ],
@@ -969,7 +983,7 @@
                     "parameter_enable": 1,
                     "patching_rect": [ 1364.0, 591.0, 44.0, 48.0 ],
                     "presentation": 1,
-                    "presentation_rect": [ 994.0, 420.0, 44.0, 48.0 ],
+                    "presentation_rect": [ 1141.0, 4.5, 44.0, 48.0 ],
                     "saved_attribute_attributes": {
                         "valueof": {
                             "parameter_initial": [ 400 ],
@@ -995,7 +1009,7 @@
                     "parameter_enable": 1,
                     "patching_rect": [ 1320.0, 591.0, 44.0, 48.0 ],
                     "presentation": 1,
-                    "presentation_rect": [ 950.0, 420.0, 44.0, 48.0 ],
+                    "presentation_rect": [ 1095.0, 4.5, 44.0, 48.0 ],
                     "saved_attribute_attributes": {
                         "valueof": {
                             "parameter_initial": [ 1 ],
@@ -1021,7 +1035,7 @@
                     "parameter_enable": 1,
                     "patching_rect": [ 1276.0, 591.0, 44.0, 48.0 ],
                     "presentation": 1,
-                    "presentation_rect": [ 906.0, 420.0, 44.0, 48.0 ],
+                    "presentation_rect": [ 1045.0, 4.5, 44.0, 48.0 ],
                     "saved_attribute_attributes": {
                         "valueof": {
                             "parameter_initial": [ 20 ],
@@ -1046,7 +1060,7 @@
                     "parameter_enable": 1,
                     "patching_rect": [ 1232.0, 591.0, 44.0, 48.0 ],
                     "presentation": 1,
-                    "presentation_rect": [ 862.0, 420.0, 44.0, 48.0 ],
+                    "presentation_rect": [ 997.0, 4.5, 44.0, 48.0 ],
                     "saved_attribute_attributes": {
                         "valueof": {
                             "parameter_initial": [ 10 ],
@@ -1113,7 +1127,7 @@
                     "parameter_enable": 1,
                     "patching_rect": [ 950.0, 666.0, 136.0, 47.0 ],
                     "presentation": 1,
-                    "presentation_rect": [ 871.0, 307.0, 136.0, 47.0 ],
+                    "presentation_rect": [ 785.0, 229.0, 136.0, 47.0 ],
                     "saved_attribute_attributes": {
                         "valueof": {
                             "parameter_initial": [ 0.0 ],
@@ -1137,7 +1151,7 @@
                     "numoutlets": 0,
                     "patching_rect": [ 950.0, 723.0, 45.0, 45.0 ],
                     "presentation": 1,
-                    "presentation_rect": [ 871.0, 364.0, 45.0, 45.0 ]
+                    "presentation_rect": [ 1272.5, 43.0, 45.0, 45.0 ]
                 }
             },
             {
@@ -7544,7 +7558,7 @@
                     "numoutlets": 0,
                     "patching_rect": [ 117.0, 745.0, 259.0, 27.0 ],
                     "presentation": 1,
-                    "presentation_rect": [ 731.0, 373.0, 128.0, 27.0 ]
+                    "presentation_rect": [ 404.0, 25.5, 128.0, 27.0 ]
                 }
             },
             {
@@ -8730,6 +8744,20 @@
                     "patching_rect": [ 117.0, 1052.0, 151.0, 22.0 ],
                     "text": "udpsend 10.14.2.233 5005"
                 }
+            },
+            {
+                "box": {
+                    "autofit": 1,
+                    "id": "obj-85",
+                    "maxclass": "fpic",
+                    "numinlets": 1,
+                    "numoutlets": 1,
+                    "outlettype": [ "jit_matrix" ],
+                    "patching_rect": [ 718.5, 560.5, 100.0, 50.0 ],
+                    "pic": "C:/Users/kkane301/Downloads/Fireplace_of_the_Dammned.jpg",
+                    "presentation": 1,
+                    "presentation_rect": [ 381.0, 2.0, 944.0, 966.0 ]
+                }
             }
         ],
         "lines": [
@@ -9778,11 +9806,6 @@
             },
             "inherited_shortname": 1
         },
-        "autosave": 0,
-        "boxgroups": [
-            {
-                "boxes": [ "obj-50", "obj-237", "obj-238", "obj-239", "obj-240", "obj-244", "obj-8", "obj-103" ]
-            }
-        ]
+        "autosave": 0
     }
 }
