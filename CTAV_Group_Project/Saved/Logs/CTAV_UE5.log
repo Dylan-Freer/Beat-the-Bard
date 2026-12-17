@@ -13046,3 +13046,131 @@ LogConfig: Set CVar [[r.VRS.ContrastAdaptiveShading:1]]
 [2026.12.17-09.07.58:544][928]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
 [2026.12.17-09.07.58:544][928]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
 [2026.12.17-09.07.58:544][928]AssetCheck: /Game/Blueprints/Characters/BardSprite Validating asset
+[2026.12.17-09.09.01:703][218]LogSlate: Window 'skeletonBPSprite' being destroyed
+[2026.12.17-09.09.06:666][542]LogSlate: Window 'BardSprite' being destroyed
+[2026.12.17-09.09.14:241][397]LogDebuggerCommands: Repeating last play command: New Editor Window (PIE)
+[2026.12.17-09.09.14:282][397]LogFMOD: Display: Loaded bank lookup
+[2026.12.17-09.09.14:282][397]LogFMOD: Display: Loaded asset lookup
+[2026.12.17-09.09.14:302][397]LogFMOD: Default sample rate = 48000
+[2026.12.17-09.09.14:302][397]LogFMOD: System sample rate = 44100
+[2026.12.17-09.09.14:302][397]LogFMOD: Matching system sample rate 44100
+[2026.12.17-09.09.14:302][397]LogFMOD: CallbackHandler not set.
+[2026.12.17-09.09.14:327][397]LogFMOD: Loading bank: ../../../../../../Users/dfreer300/Documents/GitHub/Beat-the-Bard/CTAV_Group_Project/Content/FMOD/Desktop/Attacks.bank
+[2026.12.17-09.09.14:327][397]LogFMOD: Loading bank: ../../../../../../Users/dfreer300/Documents/GitHub/Beat-the-Bard/CTAV_Group_Project/Content/FMOD/Desktop/Music.bank
+[2026.12.17-09.09.14:363][397]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.12.17-09.09.14:363][397]LogPlayLevel: Creating play world package: /Game/Maps/UEDPIE_0_Lvl_StartScreen
+[2026.12.17-09.09.14:364][397]LogPlayLevel: PIE: StaticDuplicateObject took: (0.001370s)
+[2026.12.17-09.09.14:364][397]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/Maps/Lvl_StartScreen.Lvl_StartScreen to /Game/Maps/UEDPIE_0_Lvl_StartScreen.Lvl_StartScreen (0.001408s)
+[2026.12.17-09.09.14:391][397]LogUObjectHash: Compacting FUObjectHashTables data took   1.33ms
+[2026.12.17-09.09.14:392][397]LogChaosDD: Creating Chaos Debug Draw Scene for world Lvl_StartScreen
+[2026.12.17-09.09.14:394][397]LogPlayLevel: PIE: World Init took: (0.001798s)
+[2026.12.17-09.09.14:395][397]LogAudio: Display: Creating Audio Device:                 Id: 3, Scope: Unique, Realtime: True
+[2026.12.17-09.09.14:395][397]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.12.17-09.09.14:395][397]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.12.17-09.09.14:395][397]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.12.17-09.09.14:395][397]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.12.17-09.09.14:395][397]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.12.17-09.09.14:395][397]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.12.17-09.09.14:395][397]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.12.17-09.09.14:395][397]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.12.17-09.09.14:395][397]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.12.17-09.09.14:395][397]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.12.17-09.09.14:395][397]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.12.17-09.09.14:397][397]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2026.12.17-09.09.14:488][397]LogAudioMixer: Display: Using Audio Hardware Device Speakers (Focusrite USB Audio)
+[2026.12.17-09.09.14:488][397]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.12.17-09.09.14:488][397]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.12.17-09.09.14:488][397]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.12.17-09.09.14:489][397]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=3
+[2026.12.17-09.09.14:489][397]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=3
+[2026.12.17-09.09.14:491][397]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=3
+[2026.12.17-09.09.14:491][397]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=3
+[2026.12.17-09.09.14:491][397]LogInit: FAudioDevice initialized with ID 3.
+[2026.12.17-09.09.14:491][397]LogAudio: Display: Audio Device (ID: 3) registered with world 'Lvl_StartScreen'.
+[2026.12.17-09.09.14:491][397]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 3
+[2026.12.17-09.09.14:544][397]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.17-09.09.14:544][397]LogLoad: Game class is 'GMSideScroll_C'
+[2026.12.17-09.09.14:544][397]LogWorld: Bringing World /Game/Maps/UEDPIE_0_Lvl_StartScreen.Lvl_StartScreen up for play (max tick rate 0) at 2026.12.17-09.09.14
+[2026.12.17-09.09.14:545][397]LogWorld: Bringing up level for play took: 0.000594
+[2026.12.17-09.09.14:548][397]LogOnline: OSS: Created online subsystem instance for: :Context_8
+[2026.12.17-09.09.14:551][397]LogPlayerController: Error: InputMode:UIOnly - Attempting to focus Non-Focusable widget SObjectWidget [Widget.cpp(974)]!
+[2026.12.17-09.09.14:551][397]LogViewport: Display: Viewport MouseLockMode Changed, LockOnCapture -> DoNotLock
+[2026.12.17-09.09.14:551][397]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently_IncludingInitialMouseDown -> NoCapture
+[2026.12.17-09.09.14:551][397]LogViewport: Display: Viewport MouseLockMode Changed, DoNotLock -> LockOnCapture
+[2026.12.17-09.09.14:551][397]LogViewport: Display: Viewport MouseCaptureMode Changed, NoCapture -> CapturePermanently
+[2026.12.17-09.09.14:555][397]PIE: Server logged in
+[2026.12.17-09.09.14:557][397]PIE: Play in editor total start time 0.299 seconds.
+[2026.12.17-09.09.18:016][717]LogGlobalStatus: UEngine::Browse Started Browse: "/Game/Maps/2DdungeonMap?listen"
+[2026.12.17-09.09.18:016][717]LogNet: Browse: /Game/Maps/2DdungeonMap?listen
+[2026.12.17-09.09.18:016][717]LogLoad: LoadMap: /Game/Maps/2DdungeonMap?listen
+[2026.12.17-09.09.18:016][717]LogWorld: BeginTearingDown for /Game/Maps/UEDPIE_0_Lvl_StartScreen
+[2026.12.17-09.09.18:017][717]LogWorld: UWorld::CleanupWorld for Lvl_StartScreen, bSessionEnded=true, bCleanupResources=true
+[2026.12.17-09.09.18:017][717]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.17-09.09.18:091][717]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2026.12.17-09.09.18:094][717]LogUObjectHash: Compacting FUObjectHashTables data took   1.39ms
+[2026.12.17-09.09.18:096][717]LogStreaming: Display: FlushAsyncLoading(542): 1 QueuedPackages, 0 AsyncPackages
+[2026.12.17-09.09.18:168][717]LogAudio: Display: Audio Device (ID: 3) registered with world '2DdungeonMap'.
+[2026.12.17-09.09.18:168][717]LogChaosDD: Creating Chaos Debug Draw Scene for world 2DdungeonMap
+[2026.12.17-09.09.18:169][717]LogPlayLevel: PIE: World Init took: (0.001843s)
+[2026.12.17-09.09.18:169][717]LogLoad: Game class is 'GMSideScroll_C'
+[2026.12.17-09.09.18:169][717]LogNet: ReplicationDriverClass is null! Not using ReplicationDriver.
+[2026.12.17-09.09.18:169][717]LogNetCore: DDoS detection status: detection enabled: 0 analytics enabled: 0
+[2026.12.17-09.09.18:169][717]LogPushModel: PushModel HandleCreation is now enabled
+[2026.12.17-09.09.18:169][717]LogNet: InitBase GameNetDriver (NetDriverDefinition GameNetDriver) using replication model Generic
+[2026.12.17-09.09.18:171][717]LogInit: WinSock: Socket queue. Rx: 131072 (config 131072) Tx: 131072 (config 131072)
+[2026.12.17-09.09.18:171][717]LogNet: Created socket for bind address: 0.0.0.0:7777
+[2026.12.17-09.09.18:171][717]PacketHandlerLog: Loaded PacketHandler component: Engine.EngineHandlerComponentFactory (StatelessConnectHandlerComponent)
+[2026.12.17-09.09.18:171][717]LogNet: Name:GameNetDriver Def:GameNetDriver IpNetDriver_1 IpNetDriver listening on port 7777
+[2026.12.17-09.09.18:191][717]LogWorld: Bringing World /Game/Maps/UEDPIE_0_2DdungeonMap.2DdungeonMap up for play (max tick rate 0) at 2026.12.17-09.09.18
+[2026.12.17-09.09.18:192][717]LogWorld: Bringing up level for play took: 0.020504
+[2026.12.17-09.09.18:197][717]LogOSC: Warning: Outer object not set.  OSCServer may be garbage collected if not referenced.
+[2026.12.17-09.09.18:200][717]LogOSC: Display: OSCServer 'OSCServer' started
+[2026.12.17-09.09.18:201][717]LogLoad: Took 0.184001 seconds to LoadMap(/Game/Maps/2DdungeonMap)
+[2026.12.17-09.09.18:201][717]LogGlobalStatus: UEngine::LoadMap Load map complete /Game/Maps/2DdungeonMap
+[2026.12.17-09.09.18:475][748]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 670.398865
+[2026.12.17-09.09.18:609][764]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.17-09.09.18:609][764]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 670.524231, Update Interval: 353.600281
+[2026.12.17-09.09.42:287][596]LogNet: NotifyAcceptingConnection accepted from: 10.14.2.233:57429
+[2026.12.17-09.09.42:287][596]LogHandshake: SendConnectChallenge. Timestamp: 24.279933, Cookie: 131079066177126245255198026033086225228179065054219228253061
+[2026.12.17-09.09.42:303][598]LogNet: NotifyAcceptingConnection accepted from: 10.14.2.233:57429
+[2026.12.17-09.09.42:303][598]LogHandshake: SendChallengeAck. InCookie: 131079066177126245255198026033086225228179065054219228253061
+[2026.12.17-09.09.42:303][598]LogNet: Server accepting post-challenge connection from: 10.14.2.233:57429
+[2026.12.17-09.09.42:303][598]LogNet: IpConnection_1 setting maximum channels to: 32767
+[2026.12.17-09.09.42:303][598]PacketHandlerLog: Loaded PacketHandler component: Engine.EngineHandlerComponentFactory (StatelessConnectHandlerComponent)
+[2026.12.17-09.09.42:304][598]LogNet: NotifyAcceptedConnection: Name: 2DdungeonMap, TimeStamp: 12/17/26 09:09:42, [UNetConnection] RemoteAddr: 10.14.2.233:57429, Name: IpConnection_1, Driver: Name:GameNetDriver Def:GameNetDriver IpNetDriver_1, IsServer: YES, PC: NULL, Owner: NULL, UniqueId: INVALID
+[2026.12.17-09.09.42:304][598]LogNet: AddClientConnection: Added client connection: [UNetConnection] RemoteAddr: 10.14.2.233:57429, Name: IpConnection_1, Driver: Name:GameNetDriver Def:GameNetDriver IpNetDriver_1, IsServer: YES, PC: NULL, Owner: NULL, UniqueId: INVALID
+[2026.12.17-09.09.42:319][600]LogNet: NotifyAcceptingChannel Control 0 server World /Game/Maps/UEDPIE_0_2DdungeonMap.2DdungeonMap: Accepted
+[2026.12.17-09.09.42:319][600]LogNet: Remote platform little endian=1
+[2026.12.17-09.09.42:319][600]LogNet: This platform little endian=1
+[2026.12.17-09.09.42:328][601]LogNet: Login request: ?Name=LAB-M329-12-C35512044AD74E2DD9A56FB2F94609CD userId: NULL:LAB-M329-12-C35512044AD74E2DD9A56FB2F94609CD platform: NULL
+[2026.12.17-09.09.42:346][603]LogNet: Client netspeed is 100000
+[2026.12.17-09.09.42:605][634]LogNet: Join request: /Game/Maps/2DdungeonMap?Name=LAB-M329-12-C35512044AD74E2DD9A56FB2F94609CD?SplitscreenCount=1
+[2026.12.17-09.09.42:607][634]LogNet: Join succeeded: LAB-M329-12-C3551204
+[2026.12.17-09.10.45:755][932]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.17-09.10.45:755][932]LogWorld: BeginTearingDown for /Game/Maps/UEDPIE_0_2DdungeonMap
+[2026.12.17-09.10.45:755][932]LogSlate: Window 'CTAV_UE5 Preview [NetMode: Standalone 0]  (64-bit/PC D3D SM6)' being destroyed
+[2026.12.17-09.10.45:761][932]LogWorld: UWorld::CleanupWorld for 2DdungeonMap, bSessionEnded=true, bCleanupResources=true
+[2026.12.17-09.10.45:763][932]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.17-09.10.45:764][932]LogNet: World NetDriver shutdown IpNetDriver_1 [GameNetDriver]
+[2026.12.17-09.10.45:764][932]LogNet: DestroyNamedNetDriver: Name:GameNetDriver Def:GameNetDriver IpNetDriver_1 
+[2026.12.17-09.10.45:764][932]LogNet: UNetConnection::SendCloseReason:
+[2026.12.17-09.10.45:764][932]LogNet:  - Result=HostClosedConnection, ErrorContext="HostClosedConnection"
+[2026.12.17-09.10.45:764][932]LogNet: UNetConnection::Cleanup: Closing open connection. [UNetConnection] RemoteAddr: 10.14.2.233:57429, Name: IpConnection_1, Driver: Name:GameNetDriver Def:GameNetDriver IpNetDriver_1, IsServer: YES, PC: PlayerController_C_1, Owner: PlayerController_C_1, UniqueId: NULL:LAB-M329-12-C35512044AD74E2DD9A56FB2F94609CD
+[2026.12.17-09.10.45:764][932]LogNet: UNetConnection::Close: [UNetConnection] RemoteAddr: 10.14.2.233:57429, Name: IpConnection_1, Driver: Name:GameNetDriver Def:GameNetDriver IpNetDriver_1, IsServer: YES, PC: PlayerController_C_1, Owner: PlayerController_C_1, UniqueId: NULL:LAB-M329-12-C35512044AD74E2DD9A56FB2F94609CD, Channels: 12, Time: 2026.12.17-09.10.45
+[2026.12.17-09.10.45:764][932]LogNet: UNetConnection::SendCloseReason:
+[2026.12.17-09.10.45:764][932]LogNet:  - Result=Cleanup, ErrorContext="Cleanup"
+[2026.12.17-09.10.45:764][932]LogNet: UChannel::Close: Sending CloseBunch. ChIndex == 0. Name: [UChannel] ChIndex: 0, Closing: 0 [UNetConnection] RemoteAddr: 10.14.2.233:57429, Name: IpConnection_1, Driver: Name:GameNetDriver Def:GameNetDriver IpNetDriver_1, IsServer: YES, PC: PlayerController_C_1, Owner: PlayerController_C_1, UniqueId: NULL:LAB-M329-12-C35512044AD74E2DD9A56FB2F94609CD
+[2026.12.17-09.10.45:764][932]LogNet: UNetDriver::RemoveClientConnection - Removed address 10.14.2.233:57429 from MappedClientConnections for: [UNetConnection] RemoteAddr: 10.14.2.233:57429, Name: IpConnection_1, Driver: Name:GameNetDriver Def:GameNetDriver IpNetDriver_1, IsServer: YES, PC: PlayerController_C_1, Owner: PlayerController_C_1, UniqueId: NULL:LAB-M329-12-C35512044AD74E2DD9A56FB2F94609CD
+[2026.12.17-09.10.45:764][932]LogExit: Name:GameNetDriver Def:GameNetDriver IpNetDriver_1 shut down
+[2026.12.17-09.10.45:764][932]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.12.17-09.10.45:786][932]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.17-09.10.45:829][932]LogOSC: Display: Destroying OSC Socket Receiver 'OSCServer'
+[2026.12.17-09.10.45:829][932]LogOSC: Display: Killing process thread 'OSCReceiver_OSCServer_10.14.2.235:5005'...
+[2026.12.17-09.10.45:858][932]LogOSC: Display: Process thread 'OSCReceiver_OSCServer_10.14.2.235:5005' killed successfully.
+[2026.12.17-09.10.45:858][932]LogOSC: Display: Socket 'OSCServer' 'successfully' closed.
+[2026.12.17-09.10.45:861][932]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 3
+[2026.12.17-09.10.45:861][932]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=3, StreamState=4
+[2026.12.17-09.10.45:863][932]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=3, StreamState=2
+[2026.12.17-09.10.45:943][932]LogUObjectHash: Compacting FUObjectHashTables data took   2.16ms
+[2026.12.17-09.10.45:977][933]LogPlayLevel: Display: Destroying online subsystem :Context_8
+[2026.12.17-09.12.22:902][722]LogUObjectHash: Compacting FUObjectHashTables data took   1.38ms
